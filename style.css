@@ -5,13 +5,6 @@
     box-sizing: border-box; 
 }
 
-
-
-
-
-
-
-
 /* Styling classes */
 
 /* Font manager classes */ 
@@ -41,18 +34,35 @@
 }
 
 /* Metal effect gradient */ 
+/* https://www.css-gradient.com/?colors=c4cacf,5f6b74&gd=dbr */
 .metalGradient {
   min-height: 100vh; /* full viewport height */ 
   background: #c4cacf;
   background: linear-gradient(135deg, #c4cacf 0%, #5f6b74 100%);
   background-repeat: no-repeat;
 }
-
-
-/* Edit this gradient: https://www.css-gradient.com/?colors=c4cacf,5f6b74&gd=dbr&from=css */
-
 /* Interesting metal style https://simurai.com/lab/2011/08/21/brushed-metal */
 
+/* Styling for buttons */ 
+.button {
+  background-color: #e31d2a;
+  color: white;
+  padding: 4px;
+  margin: 1rem; /* relative measurement based on font size of root element */
+  width: fit-content;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  border-radius: 12px;
+  font-family: "Syne Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* Styling for buttons with links */ 
+.button a {
+  color: white;
+}
 
 /* Header */
 .header h1 {
@@ -129,6 +139,7 @@ footer {
 }
 
 /* Main */
+
 
 main {
     border: 2px solid;
@@ -278,6 +289,18 @@ main {
   padding: 1%;
 }
 
+.formContainer h2 {
+  font-family: "Syne Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.formContainer form {
+  font-family: "Karla", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
 
 
 
