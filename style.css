@@ -1,9 +1,18 @@
-body { 
+/* Universal Selector Reset */ 
+* { 
     margin: 0;
     padding: 0;
-    width: 100%;
-    height: 100%;   
+    box-sizing: border-box; 
 }
+
+
+
+
+
+
+
+
+/* Styling classes */
 
 /* Font manager classes */ 
 .syne-mono-regular {
@@ -11,7 +20,6 @@ body {
   font-weight: 400;
   font-style: normal;
 }
-
 
 .karla-normal-weight {
   font-family: "Karla", sans-serif;
@@ -26,10 +34,42 @@ body {
   font-style: normal;
 }
 
+.space-mono-regular {
+  font-family: "Space Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* Metal effect gradient */ 
+.metalGradient {
+  min-height: 100vh; /* full viewport height */ 
+  background: #c4cacf;
+  background: linear-gradient(135deg, #c4cacf 0%, #5f6b74 100%);
+  background-repeat: no-repeat;
+}
+
+
+/* Edit this gradient: https://www.css-gradient.com/?colors=c4cacf,5f6b74&gd=dbr&from=css */
+
+/* Interesting metal style https://simurai.com/lab/2011/08/21/brushed-metal */
+
+
 /* Header */
 .header h1 {
     margin-left: 2%;
     color: #003e70;
+}
+
+/* Footer */
+/* https://abduldev.com/how-to-design-a-responsive-footer-using-html-and-css/ */
+footer {  
+    position: absolute;
+    padding: 1%;
+    bottom: 0;
+    width: 100%;
+    height: fit-content;
+    background: #3c3b40;
+    color: white;
 }
 
 
@@ -191,7 +231,19 @@ main {
   box-sizing: border-box;
   width: 95%;
   padding: 5px;
+}
+.card h3 {
+  font-family: "Space Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  border: 2px solid;
+}
 
+.card p {
+  font-family: "Karla", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
 }
 
 /* Information about the timeline */
@@ -229,13 +281,3 @@ main {
 
 
 
-/* Footer */
-.footer {  
-    position: fixed;
-    padding: 1%;
-    bottom: 0;
-    width: 100%;
-    height: fit-content;
-    background: #3c3b40;
-    color: white;
-}
