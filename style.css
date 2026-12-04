@@ -1,5 +1,6 @@
 body { 
     margin: 0;
+    padding: 0;
     width: 100%;
     height: 100%;   
 }
@@ -28,6 +29,7 @@ body {
 /* Header */
 .header h1 {
     margin-left: 2%;
+    color: #003e70;
 }
 
 
@@ -164,6 +166,65 @@ main {
   to {opacity: 1}
 }
 
+/* Timeline page */
+
+/* Timeline container */
+.timeline {
+  background: #c7c7d1;
+  padding: 1%;
+  width: auto;
+}
+
+/* Outer Layer with the timeline border */
+.outer {
+  border-left: 2px solid #922226;
+}
+
+/* Card container */
+.card {
+  position: relative;
+  margin: 0 0 20px 20px;
+  background: white;
+  color: #003865;
+  border-radius: 8px;
+  border: 2px solid;
+  box-sizing: border-box;
+  width: 95%;
+  padding: 5px;
+
+}
+
+/* Information about the timeline */
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+/* Title of the card */
+.title {
+  color: #003865;
+  position: relative;
+}
+
+/* Timeline dot  */
+.title::before {
+  content: "";
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: white;
+  border-radius: 999px;
+  left: -39px;
+  border: 3px solid #922226;
+}
+
+/* Contact page */
+.contact-form {
+  border: 2px solid;
+  padding: 1%;
+}
 
 
 
