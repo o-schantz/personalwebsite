@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+    <!-- Last validated: 12/4/26 -->
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -17,11 +18,9 @@
     </head>
 
     <body class="metalGradient">
-        <!-- Connect script -->
-        <link rel="script" href="script.js">
         
         <div class="header">
-            <h1 class="space-mono-bold">Name</h1>
+            <h1 class="space-mono-bold">oliver schantz</h1>
 
             <div class="navbar syne-mono-regular">
             <nav>
@@ -44,16 +43,17 @@
 
                 <!-- https://www.w3.org/Style/Examples/007/slideshow.en.html -->
 
+                <!-- Warning from W3 Validator that h1 elements are treated as top-level headings -- should this text be treated as a top level heading? -->
                 <div class="sliderContainer">
                     <section class="slider">
                         <div class="slide one">
-                            <img src="filing_stock.jpg" alt="Image of filing cabinets" />
-                            <span class="caption"> Archival processing </span>
+                            <img src="filing_stock.jpg" alt="Image of filing cabinets">
+                            <h1> <span class="caption"> Archival processing </span> </h1>
                         </div>
                         
                         <div class="slide two">
-                            <img src="web_stock.jpg" alt="Image of a laptop displaying JavaScript" />
-                            <span class="caption"> Web development </span>
+                            <img src="web_stock.jpg" alt="Image of a laptop displaying JavaScript">
+                            <h1> <span class="caption"> Web development </span> </h1>
                         </div>
                     </section>
                 </div>
@@ -66,9 +66,8 @@
             <div class="footerSection karla-normal-weight">
                  <p>Created Fall 2026</p>
                  
-                    <button class="button">
-                        <a href="mailto:example@example.com">Send an Email</a>
-                    </button> <br>
+                    <a href="mailto:example@example.com" class="button">Send an Email</a>
+
                 </div>
         </div>
     </footer>

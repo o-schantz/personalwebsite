@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+    <!-- Last validated: 12/4/26 -->
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -18,7 +19,7 @@
 
     <body class="metalGradient">
         <div class="header">
-            <h1 class="space-mono-bold">Name</h1>
+            <h1 class="space-mono-bold">oliver schantz</h1>
 
             <div class="navbar syne-mono-regular">
             <nav>
@@ -31,7 +32,7 @@
                         <a href="dev.html" class="karla-normal-weight">Web Development</a>
                     </div>
                 </div>
-                <a href="contact.html">Contact</a>
+               <!-- <a href="contact.html">Contact</a> -->
             </nav>
         </div>
         <!-- end of header div -->
@@ -47,21 +48,20 @@
                     <div class="contact-form">
                         <form action="contact.html" method="POST" target="parent">
                                 <label for="fname" class="formContent">First Name</label><br>
-                                <input type="text" name="fname" class="formContent"><br>
+                                <input type="text" name="fname" class="formContent" id="fname"><br>
 
                                 <label for="lname" class="formContent">Last Name</label><br>
-                                <input type="text" name="lname" class="formContent"><br>
+                                <input type="text" name="lname" class="formContent" id="lname"><br>
 
                                 <label for="email" class="formContent">Email</label><br>
-                                <input type="email" name="email" class="formContent"><br>
+                                <input type="email" name="email" class="formContent" id="email"><br>
 
                                 <label for="message">Message</label><br>
-                                <textarea id="message" class="message" name="message" rows="8" cols="50"> </textarea> <br>
+                                <textarea class="message" name="message" rows="8" cols="50" id="message"> </textarea> <br>
 
                                 <br>
 
                                 <input type="submit" value="Contact" class="button">
-                            </div>
                         </form>
                     </div>
                 </div>
@@ -74,9 +74,8 @@
             <div class="footerSection karla-normal-weight">
                     <p>Created Fall 2026</p>
 
-                    <button class="button">
-                        <a href="mailto:example@example.com">Send an Email</a>
-                    </button>
+                    <a href="mailto:example@example.com" class="button">Send an Email</a>
+
                 </div>
         </div>
     </footer>
