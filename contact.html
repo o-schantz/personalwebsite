@@ -39,32 +39,31 @@
 
         <div class="main">
             <main>
-               <section class="formContainer">
+            
+                <div class="formContainer">
+    
                 <h2>Interested in connecting?</h2>
                 <p>Provide your contact information and message below.</p>
-                <div class="contact-form">
-                    <form>
-                        <label for="fname">First Name</label><br>
-                        <input type="text" name="fname"><br>
+                    <div class="contact-form">
+                        <form action="contact.html" method="POST" target="parent">
+                                <label for="fname" class="formContent">First Name</label><br>
+                                <input type="text" name="fname" class="formContent"><br>
 
-                        <label for="lname">Last Name</label><br>
-                        <input type="text" name="lname"><br>
+                                <label for="lname" class="formContent">Last Name</label><br>
+                                <input type="text" name="lname" class="formContent"><br>
 
-                        <label for="email">Email</label><br>
-                        <input type="email" name="email"><br>
+                                <label for="email" class="formContent">Email</label><br>
+                                <input type="email" name="email" class="formContent"><br>
 
-                        <label for="message">Message</label><br>
-                        <input type="text" name="message"><br>
+                                <label for="message">Message</label><br>
+                                <textarea id="message" class="message" name="message" rows="8" cols="50"> </textarea> <br>
 
-                        <br>
+                                <br>
 
-                        <input type="submit" value="Contact" class="button">
-                    </form>
-                </div>
-               </section>
-
-                <div class="section">
-                    
+                                <input type="submit" value="Contact" class="button">
+                            </div>
+                        </form>
+                    </div>
                 </div>
 
             </main>

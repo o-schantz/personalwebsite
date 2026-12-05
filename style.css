@@ -5,6 +5,14 @@
     box-sizing: border-box; 
 }
 
+body {
+  box-sizing: border-box;
+  height: 100%;
+  padding: 0;
+  margin: 0;
+  min-height: 100vh;
+}
+
 /* Styling classes */
 
 /* Font manager classes */ 
@@ -47,6 +55,7 @@
 .button {
   background-color: #e31d2a;
   color: white;
+  border: 1px white;
   padding: 4px;
   margin: 1rem; /* relative measurement based on font size of root element */
   width: fit-content;
@@ -62,6 +71,7 @@
 /* Styling for buttons with links */ 
 .button a {
   color: white;
+  border: 1px white;
 }
 
 /* Header */
@@ -72,9 +82,12 @@
 
 /* Footer */
 /* https://abduldev.com/how-to-design-a-responsive-footer-using-html-and-css/ */
-footer {  
+
+/* https://developer.mozilla.org/en-US/docs/Web/CSS/How_to/Layout_cookbook/Sticky_footers */
+.footerContainer {  
     bottom: 0;
-    position: relative;
+    flex-grow: 0;
+    flex-shrink: 0;
     padding: 1%;
     width: 100%;
     height: 15%;
@@ -140,16 +153,20 @@ footer {
 
 /* Main */
 
-
 main {
-    border: 2px solid;
-    height: fit-content;
+    height: 100%;
     padding: 1%;
     margin: 1%;
 }
 
 /* Slideshow */
 /* https://www.thecoderashok.com/blog/automatic-image-slider-in-html-css-only */
+
+/* https://www.w3.org/Style/Examples/007/slideshow.en.html */
+
+/* https://jaketrent.com/post/css-only-fading-slideshow/ */
+
+
 
 .sliderContainer {
   position: relative;
@@ -230,55 +247,69 @@ main {
   }
 }
 
-
-
-/* Next & previous buttons */
-.prev, .next {
-  cursor: pointer;
-  position: absolute;
-  top: 50%;
-  width: auto;
-  margin-top: -22px;
-  padding: 16px;
-  color: white;
-  font-weight: bold;
-  font-size: 18px;
-  transition: 0.6s ease;
-  border-radius: 0 3px 3px 0;
-  user-select: none;
+/* Slide images and text content */
+/* animation changes the opacity to specified value after percentage seconds have passed */
+/*
+.slide {
+  position: relative;
+  min-width: 100%;
+  height: 100%;
+  font-family: "Space Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
 }
 
-/* Position the "next button" to the right */
-.next {
-  right: 0;
-  border-radius: 3px 0 0 3px;
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* auto resizing: https://www.geeksforgeeks.org/css/how-to-auto-resize-an-image-to-fit-a-div-container-using-css/ */
+
+/* Slide behavior */
+
+/*
+#slideset {
+  height: 40rem;
+  position: relative;
+  z-index: 1;
+  width: 97%;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
 }
 
-/* On hover, add a black background color with a little bit see-through */
-.prev:hover, .next:hover {
-  background-color: rgba(0,0,0,0.8);
+/* all elements within slideset from universal selector */ 
+/*
+#slideset > * {
+  animation: autoplay 14s linear infinite 0s;
+  position: absolute; 
+  top: 0; 
+  left: 0; 
+  opacity: 0.0
 }
+*/
 
-/* Number text (1/3 etc) */
-.numbertext {
-  color: #f2f2f2;
-  font-size: 12px;
-  padding: 8px 12px;
-  position: absolute;
-  top: 0;
-}
 
-/* Fading animation */
-.fade {
-  animation-name: fade;
-  animation-duration: 1.5s;
+/* animation changes the opacity to specified value after percentage seconds have passed */
+/*
+@keyframes autoplay {
+  0% {opacity: 0.0;}
+  30.00% {opacity: 1.0;}
+  50.00% {opacity: 1.0}
+  70.00% {opacity: 0.0}
+  100% {opacity: 0.0}
 }
+*/
+
+
 
 /* Timeline page */
 
 /* Timeline container */
+.timelineContainer {
+  border: 2px solid #922226;
+}
+
 .timeline {
-  background: #c7c7d1;
   padding: 1%;
   width: auto;
 }
@@ -292,7 +323,7 @@ main {
 .card {
   position: relative;
   margin: 0 0 20px 20px;
-  background: white;
+  background: #fcfafe;
   color: #003865;
   border-radius: 8px;
   border: 2px solid;
@@ -300,12 +331,24 @@ main {
   width: 95%;
   padding: 5px;
 }
+
 .card h3 {
+  font-family: "Space Mono", monospace;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.card h4 {
   font-family: "Space Mono", monospace;
   font-weight: 400;
   font-style: normal;
-  border: 2px solid;
 }
+.card .date {
+  font-family: "Space Mono", monospace;
+  font-weight: 300;
+  font-style: normal;
+}
+
 
 .card p {
   font-family: "Karla", sans-serif;
@@ -320,6 +363,7 @@ main {
   flex-direction: column;
   gap: 10px;
   width: 100%;
+  padding: 2%;
 }
 
 /* Title of the card */
@@ -332,19 +376,151 @@ main {
 .title::before {
   content: "";
   position: absolute;
-  width: 10px;
-  height: 10px;
-  background: white;
+  width: 15px;
+  height: 15px;
+  background: #fcfafe;
   border-radius: 999px;
-  left: -39px;
+  left: -59px;
   border: 3px solid #922226;
 }
 
+/* Archival work project page */ 
+.section h2 {
+  font-family: "Space Mono", monospace;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 2rem;
+}
+
+.section .sectdesc {
+  font-family: "Syne Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1.5rem;
+}
+
+.section {
+  max-height: fit-content;
+  padding: 10px;
+}
+
+
+
+
+.proj-grid {
+  display: grid;
+  grid-template-columns: 10% 90% ;
+  padding: 1%;
+  justify-items: center;
+  margin: 1%;
+  background-color: #fcfafe;
+}
+
+.proj-grid {
+  border: 1px solid #003865;
+  padding: 0.4rem;
+  text-align: left;
+}
+
+.proj-grid .proj-title {
+  font-family: "Space Mono", monospace;
+  font-weight: 700;
+  font-style: normal;
+  line-height: 2rem;
+  font-size: 1.75rem;
+}
+
+.proj-grid .created {
+  font-family: "Space Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 2rem;
+  /* margin-left: 1.5rem; */
+}
+
+.proj-grid .date {
+  font-family: "Space Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 2rem;
+  /* margin-left: 1.5rem; */
+}
+
+.proj-grid .description {
+  font-family: "Karla", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1.15rem;
+}
+
+
+
+.proj-grid .grid-right {
+  padding: 2%;
+  justify-self: start;
+  width: 100%;
+}
+
+.grid-left .shape-btn {
+  display: flex;
+  place-items: center;
+  padding: 2rem;
+}
+
+.grid-left button {
+  background-color: #e31d2a;
+  color: white;
+  border: 1px white;
+  padding: 1.5rem;
+  margin: 1rem; /* relative measurement based on font size of root element */
+  width: fit-content;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  border-radius: 50%;
+  font-family: "Syne Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+
+
+}
+
+.grid-left button:hover {
+  background-color: #3c3b40;
+  border: 1px white;
+}
+
+
+
+
 /* Contact page */
 .contact-form {
-  border: 2px solid;
   padding: 1%;
+  width: 100%;
+  height: 100%;
 }
+
+.contact-form form {
+  display: block; 
+  width: 100%;
+}
+
+.contact-form .formContent {
+  width: 100%;
+  line-height: 1.5rem;
+}
+
+.contact-form .button {
+  display: flex;
+  justify-content: start;
+  width: 55%;
+  margin-left: -0.5rem;
+}
+
+
+
+
 
 .formContainer h2 {
   font-family: "Syne Mono", monospace;
