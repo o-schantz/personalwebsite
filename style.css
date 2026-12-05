@@ -528,6 +528,13 @@ main {
   font-style: normal;
 }
 
+.formContainer p {
+  font-family: "Karla", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
 .formContainer form {
   font-family: "Karla", sans-serif;
   font-optical-sizing: auto;
